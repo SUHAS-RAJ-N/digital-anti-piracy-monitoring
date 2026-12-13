@@ -1,20 +1,17 @@
-
 # Digital Anti-Piracy Monitoring & Investigation
 
 ## Project Overview
-A practical learning project focused on digital
-copyright monitoring, website investigation,
-evidence collection and enforcement workflows.
+A beginner-level practical learning project focused on digital copyright monitoring, website investigation, evidence collection and copyright enforcement workflows.
 
 ## Project Objectives
 - Understand copyright and digital piracy.
 - Learn website and domain investigation.
 - Understand DNS and IP intelligence.
-- Practice digital evidence documentation.
-- Generate SHA-256 file hashes.
-- Learn reverse image search.
+- Practise digital evidence documentation.
+- Perform SHA-256 file-integrity verification.
+- Explore reverse image search.
 - Understand social media monitoring.
-- Learn case management and takedown workflows.
+- Learn case management and copyright takedown workflows.
 
 ## Tools Used
 - GitHub
@@ -38,12 +35,10 @@ evidence collection and enforcement workflows.
 10. Copyright enforcement workflow.
 
 ## Project Limitations
-Some investigation cases are simulated for
-learning purposes. No professional enforcement,
-real takedown or verified infringement claims
-are represented by this project.
+- Investigation cases are simulated for learning purposes.
+- No actual copyright infringement has been verified.
+- No real takedown requests have been submitted.
+- This project represents independent learning, not professional enforcement experience.
 
 ## Learning Outcome
-Developed beginner-level understanding of
-digital anti-piracy monitoring, investigation,
-evidence handling and enforcement procedures.
+Developed beginner-level understanding of digital anti-piracy monitoring, website investigation, DNS/IP intelligence, evidence handling, file-integrity verification and copyright enforcement procedures.
